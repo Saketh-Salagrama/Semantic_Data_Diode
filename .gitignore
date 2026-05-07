@@ -1,0 +1,21 @@
+# Python environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Large Data & Datasets (Protecting Metric C data)
+training_data.csv
+*.csv
+*.xlsx
+
+# Model Weights (Do not push heavy binary files)
+*.pth
+*.bin
+*.onnx
+
+# Streamlit & IDE
+.streamlit/
+.vscode/
+.DS_Store
